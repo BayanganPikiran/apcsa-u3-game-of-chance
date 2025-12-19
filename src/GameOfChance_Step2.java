@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class GameOfChance_Step2 {
+
+    public static void main(String[] args) {
+
+        Scanner keyboard = new Scanner(System.in);
+
+        // STEP 1: Program setup + welcome output
+        System.out.println("***** WELCOME *****");
+        System.out.println("This is our game of chance.\nLet's see if you won...\n");
+
+        // STEP 2: Collect user guesses
+        System.out.println("What is your guess on the dice roll?");
+        int diceGuess = keyboard.nextInt();
+
+        System.out.println("What is your guess on the coin flip, Heads (H) or Tails (T)?");
+        String coinGuess = keyboard.next();
+
+        System.out.println("What is your guess on the spinner, red (r), green (g), blue (b), or yellow (y)?");
+        String spinGuess = keyboard.next();
+
+        keyboard.close();
+    }
+}
